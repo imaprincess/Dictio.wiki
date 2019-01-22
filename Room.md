@@ -6,7 +6,7 @@ I principali attributi di una ```Room``` sono:
 * ```CAPACITY``` -> Costante che identifica la capacità della stanza, cioè il numero massimo di giocatori che possono giocare la stessa partita. 
 * ```PREPARATION_TIME``` -> Costante che identifica il tempo che intercorre fra la creazione della ```Room``` e l'inizio della partita
 * ```ANSWER_TIME``` -> Costante che identifica il tempo a disposizione per rispondere al quiz attuale
-* ```players[]``` -> Giocatori attualmente presenti nella stanza
+* ```players[]``` -> Oggetti [```Player```](https://github.com/imaprincess/Dictio/wiki/Player) attualmente presenti nella stanza
 * ```quizzes[]``` -> Quiz proposti nella stanza
 * ```code``` -> Identifica univocamente la stanza, utilizzato per l'accesso. 
 
